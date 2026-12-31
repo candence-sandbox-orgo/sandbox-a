@@ -1,0 +1,1 @@
+{"name":"sandbox-a","private":true,"scripts":{"test":"node --test"}}
