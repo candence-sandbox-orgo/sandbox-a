@@ -4,3 +4,5 @@ function total(items, discount = 0) {
   return Math.max(0, sum - discount);
 }
 module.exports = { total };
+
+// discount must be a non-negative number
